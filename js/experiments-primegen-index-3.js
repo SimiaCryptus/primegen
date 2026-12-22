@@ -108,7 +108,7 @@ const DOCS = [
   { id: 'idea', file: 'docs/idea.md', label: 'idea' },
 ];
 
-const MARKED_PATHS = ['/lib/marked.min.js', 'https://cdn.jsdelivr.net/npm/marked/marked.min.js'];
+const MARKED_PATHS = ['./js/marked.min.js', '/lib/marked.min.js'];
 
 function loadScript(src) {
   return new Promise((res, rej) => {
@@ -127,11 +127,17 @@ function ensureMarked() {
   if (markedReady) return markedReady;
   markedReady = (async () => {
     for (const p of MARKED_PATHS) {
+      const savedDefine = window.define;
       try {
+        // Temporarily mask AMD define so UMD marked.min.js attaches to window.marked
+        // without colliding with Monaco's AMD loader.
+        if (savedDefine && savedDefine.amd) window.define = undefined;
         await loadScript(p);
         if (window.marked) return true;
       } catch (e) {
         /* next */
+      } finally {
+        if (savedDefine && window.define !== savedDefine) window.define = savedDefine;
       }
     }
     return false;
