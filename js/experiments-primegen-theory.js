@@ -11,7 +11,7 @@
 (function () {
   'use strict';
 
-  var SRC = './analysis/theory_browser.html';
+  var SRC = '/primegen/theory/';
   var CARD_KEY = 'theory-browser';
 
   function $(sel, root) {
