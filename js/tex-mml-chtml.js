@@ -56,7 +56,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -339,7 +339,7 @@
                 return function (a) {
                   return (function (i) {
                     if (r) throw new TypeError('Generator is already executing.');
-                    for (; s;)
+                    for (; s; )
                       try {
                         if (
                           ((r = 1),
@@ -1063,7 +1063,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -1378,7 +1378,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -2062,7 +2062,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -3223,7 +3223,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -3407,7 +3407,7 @@
             }),
             Object.defineProperty(r.prototype, 'Parent', {
               get: function () {
-                for (var t = this.parent; t && t.notParent;) t = t.Parent;
+                for (var t = this.parent; t && t.notParent; ) t = t.Parent;
                 return t;
               },
               enumerable: !1,
@@ -3473,7 +3473,7 @@
               return 0;
             }),
             (r.prototype.childPosition = function () {
-              for (var t, e, r = this, n = r.parent; n && n.notParent;) ((r = n), (n = n.parent));
+              for (var t, e, r = this, n = r.parent; n && n.notParent; ) ((r = n), (n = n.parent));
               if (n) {
                 var o = 0;
                 try {
@@ -3562,7 +3562,8 @@
               )
                 if (y < this.childNodes.length) this.childNodes = this.childNodes.slice(0, y);
                 else
-                  for (; this.childNodes.length < y;) this.appendChild(this.factory.create('mrow'));
+                  for (; this.childNodes.length < y; )
+                    this.appendChild(this.factory.create('mrow'));
               this.setChildInheritedAttributes(t, e, n, o);
             }),
             (r.prototype.setChildInheritedAttributes = function (t, e, r, n) {
@@ -4937,7 +4938,7 @@
                     (this.open = this.fakeNode(n, { fence: !0, form: 'prefix' }, a.TEXCLASS.OPEN)),
                   i)
                 ) {
-                  for (; i.length < this.childNodes.length - 1;) i += i.charAt(i.length - 1);
+                  for (; i.length < this.childNodes.length - 1; ) i += i.charAt(i.length - 1);
                   var l = 0;
                   try {
                     for (var c = s(this.childNodes.slice(1)), u = c.next(); !u.done; u = c.next()) {
@@ -5578,7 +5579,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -5817,7 +5818,7 @@
                 }
               }),
               (e.prototype.getForms = function () {
-                for (var t = this, e = this.parent, r = this.Parent; r && r.isEmbellished;)
+                for (var t = this, e = this.parent, r = this.Parent; r && r.isEmbellished; )
                   ((t = e), (e = r.parent), (r = r.Parent));
                 if (e && e.isKind('mrow') && 1 !== e.nonSpaceLength()) {
                   if (e.firstNonSpace() === t) return ['prefix', 'infix', 'postfix'];
@@ -6353,7 +6354,7 @@
                 return null;
               }),
               (e.prototype.lastNonSpace = function () {
-                for (var t = this.childNodes.length; --t >= 0;) {
+                for (var t = this.childNodes.length; --t >= 0; ) {
                   var e = this.childNodes[t];
                   if (e && !e.isSpacelike) return e;
                 }
@@ -9285,7 +9286,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -9555,7 +9556,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -9952,7 +9953,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -10102,7 +10103,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -10203,7 +10204,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -10489,7 +10490,7 @@
               i = r.call(t),
               s = [];
             try {
-              for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+              for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
             } catch (t) {
               o = { error: t };
             } finally {
@@ -10862,7 +10863,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -11520,7 +11521,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -11676,7 +11677,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -12259,7 +12260,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -12341,7 +12342,7 @@
               }),
               (e.prototype.findMathInString = function (t, e, r) {
                 var n, o;
-                for (this.start.lastIndex = 0; (n = this.start.exec(r));) {
+                for (this.start.lastIndex = 0; (n = this.start.exec(r)); ) {
                   if (void 0 !== n[this.env] && this.env) {
                     var i = '\\\\end\\s*(\\{' + (0, a.quotePattern)(n[this.env]) + '\\})';
                     (o = this.findEnd(r, e, n, [
@@ -12409,7 +12410,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -12620,7 +12621,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -12727,7 +12728,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -12900,7 +12901,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -13004,7 +13005,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -13140,7 +13141,7 @@
                 }
               }),
               (t.prototype.inTree = function (t) {
-                for (; t && t !== this.root;) t = t.parent;
+                for (; t && t !== this.root; ) t = t.parent;
                 return !!t;
               }),
               t
@@ -13159,7 +13160,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -13275,11 +13276,11 @@
             return e + r;
           }
           function v(t, e) {
-            for (; e > 0;) ((t = t.trim().slice(1, -1)), e--);
+            for (; e > 0; ) ((t = t.trim().slice(1, -1)), e--);
             return t.trim();
           }
           function _(t, e) {
-            for (var r = t.length, n = 0, o = '', i = 0, s = 0, a = !0, l = !1; i < r;) {
+            for (var r = t.length, n = 0, o = '', i = 0, s = 0, a = !0, l = !1; i < r; ) {
               var c = t[i++];
               switch (c) {
                 case ' ':
@@ -13401,7 +13402,7 @@
                 f = '',
                 d = 0;
               if (e.match(/\\?[${}\\]|\\\(|\\(eq)?ref\s*\{/)) {
-                for (; p < e.length;)
+                for (; p < e.length; )
                   if ('$' === (o = e.charAt(p++)))
                     '$' === f && 0 === d
                       ? ((i = t.create('node', 'TeXAtom', [
@@ -13495,7 +13496,7 @@
               );
             }),
             (t.substituteArgs = function (t, e, r) {
-              for (var n = '', o = '', i = 0; i < r.length;) {
+              for (var n = '', o = '', i = 0; i < r.length; ) {
                 var s = r.charAt(i++);
                 if ('\\' === s) n += s + r.charAt(i++);
                 else if ('#' === s)
@@ -13576,7 +13577,7 @@
                   s,
                   a = {},
                   l = t;
-                for (; l;)
+                for (; l; )
                   ((i = (e = n(_(l, ['=', ',']), 3))[0]),
                     (o = e[1]),
                     (l = e[2]),
@@ -13640,7 +13641,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -13785,7 +13786,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -14176,7 +14177,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -14917,7 +14918,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -15046,7 +15047,7 @@
                 return r;
               }),
               (t.prototype.Parse = function () {
-                for (var t; this.i < this.string.length;)
+                for (var t; this.i < this.string.length; )
                   ((t = this.getCodePoint()),
                     (this.i += t.length),
                     this.parse('character', [this, t]));
@@ -15090,7 +15091,7 @@
                 return !!this.string.charAt(this.i).match(/\s/);
               }),
               (t.prototype.GetNext = function () {
-                for (; this.nextIsSpace();) this.i++;
+                for (; this.nextIsSpace(); ) this.i++;
                 return this.getCodePoint();
               }),
               (t.prototype.GetCS = function () {
@@ -15117,7 +15118,7 @@
                   case '\\':
                     return (this.i++, '\\' + this.GetCS());
                   case '{':
-                    for (var r = ++this.i, n = 1; this.i < this.string.length;)
+                    for (var r = ++this.i, n = 1; this.i < this.string.length; )
                       switch (this.string.charAt(this.i++)) {
                         case '\\':
                           this.i++;
@@ -15135,7 +15136,7 @@
               }),
               (t.prototype.GetBrackets = function (t, e) {
                 if ('[' !== this.GetNext()) return e;
-                for (var r = ++this.i, n = 0; this.i < this.string.length;)
+                for (var r = ++this.i, n = 0; this.i < this.string.length; )
                   switch (this.string.charAt(this.i++)) {
                     case '{':
                       n++;
@@ -15197,8 +15198,8 @@
                 );
               }),
               (t.prototype.GetUpTo = function (t, e) {
-                for (; this.nextIsSpace();) this.i++;
-                for (var r = this.i, n = 0; this.i < this.string.length;) {
+                for (; this.nextIsSpace(); ) this.i++;
+                for (var r = this.i, n = 0; this.i < this.string.length; ) {
                   var o = this.i,
                     i = this.GetNext();
                   switch (((this.i += i.length), i)) {
@@ -15483,7 +15484,7 @@
                 throw new u.default('XalignOverflow', 'Extra %1 in row of %2', '&', this.name);
             }),
             (e.prototype.EndRow = function () {
-              for (var e, r = this.row, n = this.getProperty('xalignat'); r.length < n;)
+              for (var e, r = this.row, n = this.getProperty('xalignat'); r.length < n; )
                 r.push(this.create('node', 'mtd'));
               for (
                 this.row = [], this.padded && this.row.push(this.create('node', 'mtd'));
@@ -15940,7 +15941,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -15999,7 +16000,7 @@
                 'Argument to %1 must me a positive integer',
                 '\\begin{' + l + '}'
               );
-            for (var h = parseInt(i, 10); h > 0;) ((c += 'rl'), u.push('0em 0em'), h--);
+            for (var h = parseInt(i, 10); h > 0; ) ((c += 'rl'), u.push('0em 0em'), h--);
             var f = u.join(' ');
             if (o) return e.AmsMethods.EqnArray(t, r, n, o, c, f);
             var d = e.AmsMethods.EqnArray(t, r, n, o, c, f);
@@ -16288,7 +16289,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -16733,7 +16734,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -17593,7 +17594,7 @@
                   : t.length < this.table.length - 1 && (this.arraydef.rowlines += ' none');
               }
               if (this.getProperty('rowspacing')) {
-                for (var e = this.arraydef.rowspacing.split(/ /); e.length < this.table.length;)
+                for (var e = this.arraydef.rowspacing.split(/ /); e.length < this.table.length; )
                   e.push(this.getProperty('rowspacing') + 'em');
                 this.arraydef.rowspacing = e.join(' ');
               }
@@ -17605,7 +17606,7 @@
                   var r = h.default.dimen2em(e[0]);
                   this.setProperty('rowspacing', r);
                 }
-                for (var n = this.getProperty('rowspacing'); e.length < this.table.length;)
+                for (var n = this.getProperty('rowspacing'); e.length < this.table.length; )
                   e.push(h.default.Em(n));
                 ((e[this.table.length - 1] = h.default.Em(Math.max(0, n + h.default.dimen2em(t)))),
                   (this.arraydef.rowspacing = e.join(' ')));
@@ -17656,7 +17657,7 @@
                 var r = this.arraydef[t].split(/ /),
                   n = s([], i(r), !1);
                 if (n.length > 1) {
-                  for (; n.length < e;) n.push.apply(n, s([], i(r), !1));
+                  for (; n.length < e; ) n.push.apply(n, s([], i(r), !1));
                   this.arraydef[t] = n.slice(0, e).join(' ');
                 }
               }
@@ -18467,7 +18468,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -18624,7 +18625,7 @@
             t.Push(t.itemFactory.create('prime', r, o));
           }),
           (_.Comment = function (t, e) {
-            for (; t.i < t.string.length && '\n' !== t.string.charAt(t.i);) t.i++;
+            for (; t.i < t.string.length && '\n' !== t.string.charAt(t.i); ) t.i++;
           }),
           (_.Hash = function (t, e) {
             throw new p.default(
@@ -18851,7 +18852,7 @@
             }
             if (!r || !r.isToken)
               throw new p.default('NotMathMLToken', '%1 is not a token element', n);
-            for (; '' !== o;) {
+            for (; '' !== o; ) {
               var l = o.match(/^([a-z]+)\s*=\s*('[^']*'|"[^"]*"|[^ ,]*)\s*,?\s*/i);
               if (!l) throw new p.default('InvalidMathMLAttr', 'Invalid MathML attribute: %1', o);
               if (!r.attributes.hasDefault(l[1]) && !S[l[1]])
@@ -19737,7 +19738,7 @@
               return r;
             }),
             (t.GetTemplate = function (t, e, r) {
-              for (var n = t.GetNext(), o = [], i = 0, a = t.i; t.i < t.string.length;) {
+              for (var n = t.GetNext(), o = [], i = 0, a = t.i; t.i < t.string.length; ) {
                 if ('#' === (n = t.GetNext())) {
                   if (
                     (a !== t.i && (o[i] = t.string.substr(a, t.i - a)),
@@ -19766,7 +19767,7 @@
             }),
             (t.GetParameter = function (t, r, n) {
               if (null == n) return t.GetArgument(r);
-              for (var o = t.i, i = 0, a = 0; t.i < t.string.length;) {
+              for (var o = t.i, i = 0, a = 0; t.i < t.string.length; ) {
                 var l = t.string.charAt(t.i);
                 if ('{' === l) (t.i === o && (a = 1), t.GetArgument(r), (i = t.i - o));
                 else {
@@ -19877,7 +19878,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -20404,7 +20405,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -20786,7 +20787,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -20990,7 +20991,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -21740,7 +21741,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -21941,7 +21942,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -22777,7 +22778,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -23111,7 +23112,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -23244,7 +23245,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -23521,7 +23522,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -23625,7 +23626,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -23755,7 +23756,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -23829,7 +23830,7 @@
                   r = this.adaptor;
                 try {
                   for (var n = i(r.childNodes(this.itable)), o = n.next(); !o.done; o = n.next())
-                    for (var s = o.value; r.childNodes(s).length < this.numCols;)
+                    for (var s = o.value; r.childNodes(s).length < this.numCols; )
                       r.append(s, this.html('mjx-mtd', { extra: !0 }));
                 } catch (e) {
                   t = { error: e };
@@ -24107,10 +24108,12 @@
                   (i.setStyle(s, 'height', this.em(r)),
                     i.setStyle(s, 'verticalAlign', this.em(-n)));
                   var a = t.parent;
-                  if (!(
-                    (a.node.isKind('mlabeledtr') && t === a.childNodes[0]) ||
-                    ('baseline' !== e && 'axis' !== e)
-                  ))
+                  if (
+                    !(
+                      (a.node.isKind('mlabeledtr') && t === a.childNodes[0]) ||
+                      ('baseline' !== e && 'axis' !== e)
+                    )
+                  )
                     return !0;
                 }
                 return !1;
@@ -24720,7 +24723,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -26623,7 +26626,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -27058,7 +27061,7 @@
               i = r.call(t),
               s = [];
             try {
-              for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+              for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
             } catch (t) {
               o = { error: t };
             } finally {
@@ -27342,7 +27345,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -27904,7 +27907,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -28563,7 +28566,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -28680,7 +28683,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -28882,7 +28885,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -29215,7 +29218,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -29349,7 +29352,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -29544,7 +29547,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -29695,7 +29698,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -29983,7 +29986,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -30245,7 +30248,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -30441,7 +30444,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -30637,7 +30640,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -30778,7 +30781,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -30919,7 +30922,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -31105,7 +31108,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -31201,7 +31204,7 @@
                 configurable: !0,
               }),
               (e.prototype.findContainer = function () {
-                for (var t = this, e = t.parent; e && (e.node.notParent || e.node.isKind('mrow'));)
+                for (var t = this, e = t.parent; e && (e.node.notParent || e.node.isKind('mrow')); )
                   ((t = e), (e = e.parent));
                 ((this.container = e), (this.containerI = t.node.childPosition()));
               }),
@@ -31655,7 +31658,7 @@
                 var r = this.numCols - e,
                   n = this.getAttributeArray(t);
                 if (0 === n.length) return null;
-                for (; n.length < r;) n.push(n[n.length - 1]);
+                for (; n.length < r; ) n.push(n[n.length - 1]);
                 return (n.length > r && n.splice(r), n);
               }),
               (e.prototype.getRowAttributes = function (t, e) {
@@ -31663,7 +31666,7 @@
                 var r = this.numRows - e,
                   n = this.getAttributeArray(t);
                 if (0 === n.length) return null;
-                for (; n.length < r;) n.push(n[n.length - 1]);
+                for (; n.length < r; ) n.push(n[n.length - 1]);
                 return (n.length > r && n.splice(r), n);
               }),
               (e.prototype.getAttributeArray = function (t) {
@@ -32067,7 +32070,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -32276,7 +32279,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -32415,7 +32418,7 @@
                   return null;
                 }),
                 (e.prototype.getBaseScale = function () {
-                  for (var t = this.baseCore, e = 1; t && t !== this;) {
+                  for (var t = this.baseCore, e = 1; t && t !== this; ) {
                     ((e *= t.getOuterBBox().rscale), (t = t.parent));
                   }
                   return e;
@@ -32771,7 +32774,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -35638,7 +35641,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -35711,7 +35714,7 @@
                   }));
               }),
               (e.prototype.getSemanticNode = function () {
-                for (var t = this.mathItem.root; t && !t.isKind('semantics');) {
+                for (var t = this.mathItem.root; t && !t.isKind('semantics'); ) {
                   if (t.isToken || 1 !== t.childNodes.length) return null;
                   t = t.childNodes[0];
                 }
@@ -35835,7 +35838,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -36809,7 +36812,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -37290,7 +37293,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -37872,7 +37875,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -37924,7 +37927,7 @@
                 n = this.items;
               return new Promise(function (e, o) {
                 !(function i() {
-                  for (var l; ++r < n.length;) {
+                  for (var l; ++r < n.length; ) {
                     var c = (l = n[r]).item.apply(l, a([], s(t), !1));
                     if (c instanceof Promise)
                       return void c.then(i).catch(function (t) {
@@ -37970,7 +37973,7 @@
                 return function (a) {
                   return (function (i) {
                     if (r) throw new TypeError('Generator is already executing.');
-                    for (; s;)
+                    for (; s; )
                       try {
                         if (
                           ((r = 1),
@@ -38042,7 +38045,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -38176,7 +38179,7 @@
                   if (t) throw t.error;
                 }
               }
-              for (var u = this.list.next; u.data !== e.END;) {
+              for (var u = this.list.next; u.data !== e.END; ) {
                 var p = u.next;
                 (s.has(u.data) &&
                   ((u.prev.next = u.next), (u.next.prev = u.prev), (u.next = u.prev = null)),
@@ -38222,7 +38225,7 @@
             }),
             (t.prototype.insert = function (t, r) {
               (void 0 === r && (r = null), null === r && (r = this.isBefore.bind(this)));
-              for (var n = new s(t), o = this.list.next; o.data !== e.END && r(o.data, n.data);)
+              for (var n = new s(t), o = this.list.next; o.data !== e.END && r(o.data, n.data); )
                 o = o.next;
               return ((n.prev = o.prev), (n.next = o), (o.prev.next = o.prev = n), this);
             }),
@@ -38244,7 +38247,7 @@
                   if (r) throw r.error;
                 }
               }
-              for (this.list.next = this.list.prev = this.list; o.length > 1;) {
+              for (this.list.next = this.list.prev = this.list; o.length > 1; ) {
                 var c = o.shift(),
                   u = o.shift();
                 (c.merge(u, e), o.push(c));
@@ -38254,7 +38257,7 @@
             (t.prototype.merge = function (t, r) {
               var o, i, s, a, l;
               (void 0 === r && (r = null), null === r && (r = this.isBefore.bind(this)));
-              for (var c = this.list.next, u = t.list.next; c.data !== e.END && u.data !== e.END;)
+              for (var c = this.list.next, u = t.list.next; c.data !== e.END && u.data !== e.END; )
                 r(u.data, c.data)
                   ? ((o = n([c, u], 2)),
                     (u.prev.next = o[0]),
@@ -38314,7 +38317,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -38749,7 +38752,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -38773,7 +38776,7 @@
         var i = ['top', 'right', 'bottom', 'left'],
           s = ['width', 'style', 'color'];
         function a(t) {
-          for (var e = t.split(/((?:'[^']*'|"[^"]*"|,[\s\n]|[^\s\n])*)/g), r = []; e.length > 1;)
+          for (var e = t.split(/((?:'[^']*'|"[^"]*"|,[\s\n]|[^\s\n])*)/g), r = []; e.length > 1; )
             (e.shift(), r.push(e.shift()));
           return r;
         }
@@ -39138,7 +39141,7 @@
               void 0 === t && (t = '');
               var e = this.constructor.pattern;
               this.styles = {};
-              for (var r = t.replace(e.comment, '').split(e.style); r.length > 1;) {
+              for (var r = t.replace(e.comment, '').split(e.style); r.length > 1; ) {
                 var o = n(r.splice(0, 3), 3),
                   i = o[0],
                   s = o[1],
@@ -39288,7 +39291,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -41416,7 +41419,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -41593,7 +41596,7 @@
                 i = r.call(t),
                 s = [];
               try {
-                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done;) s.push(n.value);
+                for (; (void 0 === e || e-- > 0) && !(n = i.next()).done; ) s.push(n.value);
               } catch (t) {
                 o = { error: t };
               } finally {
@@ -41780,7 +41783,7 @@
               });
             }),
             (e.prototype.combineColumn = function (t, e) {
-              for (var r = [], n = 0; t[n] || e[n];) {
+              for (var r = [], n = 0; t[n] || e[n]; ) {
                 if (!t[n]) {
                   r = r.concat(e.slice(n));
                   break;
@@ -42296,7 +42299,7 @@
           }
           if (p(r)) {
             let t = r.close.slice();
-            for (; t.length > 0;) {
+            for (; t.length > 0; ) {
               let o = l.pop();
               const i = (0, n.setdifference)(o, t);
               if (((t = (0, n.setdifference)(t, o)), (o = i), 0 !== t.length)) {
@@ -42715,7 +42718,7 @@
           for (const e of t) {
             const t = S(e.sep, e.height);
             let n = e.cells.shift();
-            for (; e.cells.length;) ((n = h(n, t)), (n = h(n, e.cells.shift())));
+            for (; e.cells.length; ) ((n = h(n, t)), (n = h(n, e.cells.shift())));
             ((n = h(S(e.lfence, e.height), n)),
               (n = h(n, S(e.rfence, e.height))),
               r.push(n),
@@ -42725,7 +42728,7 @@
         }
         function S(t, e) {
           let r = '';
-          for (; e;) ((r += t + '\n'), e--);
+          for (; e; ) ((r += t + '\n'), e--);
           return r.slice(0, -1);
         }
         function M(t) {
@@ -43003,7 +43006,7 @@
           }),
           (e.interleaveLists = function (t, e) {
             const r = [];
-            for (; t.length || e.length;)
+            for (; t.length || e.length; )
               (t.length && r.push(t.shift()), e.length && r.push(e.shift()));
             return r;
           }),
@@ -44304,7 +44307,7 @@
           (e.updateEvaluator = function (t) {
             if (n.default.getInstance().mode !== o.Mode.HTTP) return;
             let r = t;
-            for (; r && !r.evaluate;) r = r.parentNode;
+            for (; r && !r.evaluate; ) r = r.parentNode;
             r && r.evaluate
               ? (e.xpath.currentDocument = r)
               : t.ownerDocument && (e.xpath.currentDocument = t.ownerDocument);
@@ -44441,7 +44444,7 @@
           }
           getFenced_() {
             let t = this.semantic;
-            for (; !this.fencedElement(t);) t = t.childNodes[0];
+            for (; !this.fencedElement(t); ) t = t.childNodes[0];
             ((this.fenced = t.childNodes[0]),
               (this.ofence = t.contentNodes[0]),
               (this.cfence = t.contentNodes[1]),
@@ -44450,14 +44453,14 @@
           }
           getFencedMml_() {
             let t = this.ofenceMml.nextSibling;
-            for (t = t === this.fencedMml ? t : this.fencedMml; t && t !== this.cfenceMml;)
+            for (t = t === this.fencedMml ? t : this.fencedMml; t && t !== this.cfenceMml; )
               (this.fencedMmlNodes.push(t), (t = t.nextSibling));
           }
           getFencesMml_() {
             let t = this.semantic;
             const e = Object.keys(this.ofenceMap),
               r = Object.keys(this.cfenceMap);
-            for (; !((this.ofenceMml && this.cfenceMml) || t === this.fenced);)
+            for (; !((this.ofenceMml && this.cfenceMml) || t === this.fenced); )
               (-1 === e.indexOf(t.fencePointer) ||
                 this.ofenceMml ||
                 (this.ofenceMml = t.mathmlTree),
@@ -44474,7 +44477,7 @@
             let t = this.semantic,
               e = null;
             const r = this.introduceNewLayer_();
-            for ((0, u.setAttributes)(r, this.fenced.parent); !this.fencedElement(t);) {
+            for ((0, u.setAttributes)(r, this.fenced.parent); !this.fencedElement(t); ) {
               const o = t.mathmlTree,
                 i = this.specialCase_(t, o);
               if (i) t = i;
@@ -44539,7 +44542,7 @@
               !r.parentNode)
             ) {
               const t = n.createElement('mrow');
-              for (; r.childNodes.length > 0;) t.appendChild(r.childNodes[0]);
+              for (; r.childNodes.length > 0; ) t.appendChild(r.childNodes[0]);
               (r.appendChild(t), (r = t));
             }
             return r;
@@ -44547,7 +44550,7 @@
           fullFence(t) {
             const e = this.fencedMml.parentNode;
             let r = t;
-            for (; r.parentNode && r.parentNode !== e;) r = r.parentNode;
+            for (; r.parentNode && r.parentNode !== e; ) r = r.parentNode;
             return r;
           }
           cleanupParents_() {
@@ -45147,7 +45150,7 @@
           const n = [];
           let i = o.toArray(t.childNodes),
             s = !1;
-          for (; i.length;) {
+          for (; i.length; ) {
             const t = i.shift();
             if (t.hasAttribute(u.Attribute.TYPE)) {
               n.push(t);
@@ -45163,7 +45166,7 @@
             l = r.childNodes.map(function (t) {
               return t.mathmlTree;
             });
-          for (; l.length;) {
+          for (; l.length; ) {
             const t = l.pop();
             if (t) {
               if (-1 !== n.indexOf(t)) break;
@@ -45175,7 +45178,7 @@
         function b(t) {
           const e = [];
           let r = o.toArray(t.childNodes);
-          for (; r.length;) {
+          for (; r.length; ) {
             const t = r.shift();
             t.nodeType === o.NodeType.ELEMENT_NODE &&
               (t.hasAttribute(u.Attribute.TYPE)
@@ -45194,7 +45197,7 @@
               t.appendChild(e);
             });
           let i = 0;
-          for (; e.length;) {
+          for (; e.length; ) {
             const r = e[0];
             n[i] === r || M(n[i], r)
               ? (e.shift(), i++)
@@ -45207,7 +45210,7 @@
           if (!e) return void t.insertBefore(r, null);
           let n = e,
             o = P(n);
-          for (; o && o.firstChild === n && !n.hasAttribute('AuxiliaryImplicit') && o !== t;)
+          for (; o && o.firstChild === n && !n.hasAttribute('AuxiliaryImplicit') && o !== t; )
             ((n = o), (o = P(n)));
           o && (o.insertBefore(r, n), n.removeAttribute('AuxiliaryImplicit'));
         }
@@ -45257,26 +45260,26 @@
         }
         function E(t, e) {
           let r = 0;
-          for (; t[r] && -1 === e.indexOf(t[r]);) r++;
+          for (; t[r] && -1 === e.indexOf(t[r]); ) r++;
           return t.slice(0, r + 1);
         }
         function A(t) {
           let e = 0,
             r = null;
-          for (; !r && e < t.length;) (t[e].parentNode && (r = t[e]), e++);
+          for (; !r && e < t.length; ) (t[e].parentNode && (r = t[e]), e++);
           return r;
         }
         function C(t, e) {
           const r = e || ((t) => !1),
             n = [t];
-          for (; !r(t) && !c.hasMathTag(t) && t.parentNode;) ((t = P(t)), n.unshift(t));
+          for (; !r(t) && !c.hasMathTag(t) && t.parentNode; ) ((t = P(t)), n.unshift(t));
           return n;
         }
         function T(t, e) {
           return !(!t || !e || t.previousSibling || e.nextSibling);
         }
         function N(t) {
-          for (; !c.hasMathTag(t) && L(t);) t = P(t);
+          for (; !c.hasMathTag(t) && L(t); ) t = P(t);
           return t;
         }
         function w(t) {
@@ -45480,7 +45483,7 @@
               });
           }
           unhighlightAll() {
-            for (; this.currentHighlights.length > 0;) this.unhighlight();
+            for (; this.currentHighlights.length > 0; ) this.unhighlight();
           }
           setColor(t) {
             this.color = t;
@@ -46031,7 +46034,7 @@
           static collectRules_(t) {
             const e = [];
             let r = [t];
-            for (; r.length;) {
+            for (; r.length; ) {
               const t = r.shift();
               if (t.getKind() === n.TrieNodeKind.QUERY || t.getKind() === n.TrieNodeKind.BOOLEAN) {
                 const r = t.getRule();
@@ -46068,10 +46071,10 @@
           lookupRules(t, e) {
             let r = [this.root];
             const o = [];
-            for (; e.length;) {
+            for (; e.length; ) {
               const t = e.shift(),
                 o = [];
-              for (; r.length;) {
+              for (; r.length; ) {
                 r.shift()
                   .getChildren()
                   .forEach((e) => {
@@ -46082,7 +46085,7 @@
               }
               r = o.slice();
             }
-            for (; r.length;) {
+            for (; r.length; ) {
               const e = r.shift();
               if (e.getRule) {
                 const t = e.getRule();
@@ -46115,7 +46118,7 @@
           }
           byConstraint(t) {
             let e = this.root;
-            for (; t.length && e;) {
+            for (; t.length && e; ) {
               const r = t.shift();
               e = e.getChild(r);
             }
@@ -46985,7 +46988,7 @@
           if (t >= Math.pow(10, 36)) return t.toString();
           let e = 0,
             r = '';
-          for (; t > 0;) {
+          for (; t > 0; ) {
             const n = t % (e > 1 ? 1e6 : 1e3);
             if (n) {
               let t = a.large[e];
@@ -47046,7 +47049,7 @@
           if (t >= Math.pow(10, 36)) return t.toString();
           let r = 0,
             i = '';
-          for (; t > 0;) {
+          for (; t > 0; ) {
             const s = t % 1e3;
             if (s) {
               const t = o(s, e && !r);
@@ -47106,7 +47109,7 @@
           if (t >= Math.pow(10, 36)) return t.toString();
           let e = 0,
             r = '';
-          for (; t > 0;) {
+          for (; t > 0; ) {
             const i = t % 1e3;
             if (i) {
               const s = o(t % 1e3);
@@ -47161,7 +47164,7 @@
           if (t >= Math.pow(10, 36)) return t.toString();
           let e = 0,
             r = '';
-          for (; t > 0;) {
+          for (; t > 0; ) {
             (t % 1e3 && (r = n(t % 1e3) + (e ? '-' + s.large[e] + '-' : '') + r),
               (t = Math.floor(t / 1e3)),
               e++);
@@ -47243,7 +47246,7 @@
             if (t >= Math.pow(10, 36)) return t.toString();
             let e = 0,
               r = '';
-            for (; t > 0;) {
+            for (; t > 0; ) {
               const n = t % 1e3;
               if (n) {
                 let t = i.large[e];
@@ -47311,7 +47314,7 @@
             (u.tens = u.special['tens-' + n.default.getInstance().subiso]);
           let e = 0,
             r = '';
-          for (; t > 0;) {
+          for (; t > 0; ) {
             const n = t % 1e3;
             if (n) {
               let t = u.large[e];
@@ -47381,7 +47384,7 @@
             );
           })(t % 1e3);
           if (!(t = Math.floor(t / 1e3))) return n;
-          for (; t > 0;) {
+          for (; t > 0; ) {
             const n = t % 100;
             (n && (r = s.ones[n] + s.numSep + s.large[e] + (r ? s.numSep + r : '')),
               (t = Math.floor(t / 100)),
@@ -47451,7 +47454,7 @@
           if (1 === t && n.Grammar.getInstance().getParameter('fraction')) return 'un';
           let e = 0,
             r = '';
-          for (; t > 0;) {
+          for (; t > 0; ) {
             (t % 1e3 && (r = o(t % 1e3) + (e ? '-' + a.large[e] + '-' : '') + r),
               (t = Math.floor(t / 1e3)),
               e++);
@@ -47555,7 +47558,7 @@
                   if (t >= Math.pow(10, 36)) return t.toString();
                   let r = 0,
                     n = '';
-                  for (; t > 0;) {
+                  for (; t > 0; ) {
                     const o = t % 1e3;
                     if (o) {
                       const i = c(t % 1e3, !r && e);
@@ -47576,7 +47579,7 @@
                   if (t >= Math.pow(10, 36)) return t.toString();
                   let r = 0,
                     n = '';
-                  for (; t > 0;) {
+                  for (; t > 0; ) {
                     const i = t % 1e3;
                     if (i) {
                       const s = o(t % 1e3, !r && e);
@@ -47626,7 +47629,7 @@
           if (t >= Math.pow(10, 36)) return t.toString();
           let r = 0,
             o = '';
-          for (; t > 0;) {
+          for (; t > 0; ) {
             const i = t % 1e3;
             if (i) {
               const a = s.large[r],
@@ -48631,7 +48634,7 @@
                 e.push(this.evaluateCharacter(t));
               else {
                 let n = t;
-                for (; n;) {
+                for (; n; ) {
                   r = this.matchNumber_(n);
                   const t = n.match(new RegExp('^[' + o.LOCALE.MESSAGES.regexp.TEXT + ']+'));
                   if (r) (e.push(this.evaluateCharacter(r.number)), (n = n.substring(r.length)));
@@ -48908,7 +48911,7 @@
         function p(t, e) {
           const r = [];
           let n = '';
-          for (; '' !== t;) {
+          for (; '' !== t; ) {
             const o = t.search(e);
             if (-1 === o) {
               if ((t.match(/"/g) || []).length % 2 != 0)
@@ -52769,11 +52772,11 @@
                     let n = t.comp.shift(),
                       o = null,
                       i = [];
-                    for (; t.comp.length;)
+                    for (; t.comp.length; )
                       if (((i = []), n.length))
                         (o && e.push(o), r.push(n), (o = t.rel.shift()), (n = t.comp.shift()));
                       else {
-                        for (o && i.push(o); !n.length && t.comp.length;)
+                        for (o && i.push(o); !n.length && t.comp.length; )
                           ((n = t.comp.shift()), i.push(t.rel.shift()));
                         o = p(i, n, r);
                       }
@@ -53790,7 +53793,7 @@
             let e = 0;
             const r = t.childNodes.length;
             let n;
-            for (; e < r && (!(n = t.childNodes[e]) || !n.childNodes.length);) e++;
+            for (; e < r && (!(n = t.childNodes[e]) || !n.childNodes.length); ) e++;
             if (e >= r) return;
             const o = n.childNodes[0].role;
             'unknown' !== o &&
@@ -53862,14 +53865,14 @@
           }
           static getSpacer_(t) {
             if ('MSPACE' === n.tagName(t)) return t;
-            for (; l.hasEmptyTag(t) && 1 === t.childNodes.length;)
+            for (; l.hasEmptyTag(t) && 1 === t.childNodes.length; )
               if (((t = t.childNodes[0]), 'MSPACE' === n.tagName(t))) return t;
             return null;
           }
           static fenceToPunct_(t) {
             const e = c.FENCE_TO_PUNCT_[t.role];
             if (e) {
-              for (; t.embellished;)
+              for (; t.embellished; )
                 ((t.embellished = 'punctuation'),
                   a.isRole(t, 'subsup') || a.isRole(t, 'underover') || (t.role = e),
                   (t = t.childNodes[0]));
@@ -54039,7 +54042,7 @@
               r = t.comp,
               n = [],
               o = [];
-            for (; e.length > 0;) {
+            for (; e.length > 0; ) {
               const t = e.shift();
               let i = r.shift();
               a.isElligibleEmbellishedFence(t)
@@ -54533,7 +54536,7 @@
             if (0 === t.length) return c.getInstance().factory_.makeEmptyNode();
             if (1 === (t = c.getInstance().explicitMixed_(t)).length) return t[0];
             const e = [];
-            for (; t.length > 0 && a.isOperator(t[0]);) e.push(t.shift());
+            for (; t.length > 0 && a.isOperator(t[0]); ) e.push(t.shift());
             if (0 === t.length) return c.getInstance().prefixNode_(e.pop(), e);
             if (1 === t.length) return c.getInstance().prefixNode_(t[0], e);
             t = i.run('convert_juxtaposition', t);
@@ -54581,7 +54584,7 @@
           appendLastOperand_(t, e, r) {
             let n = t,
               o = t.childNodes[t.childNodes.length - 1];
-            for (; o && 'infixop' === o.type && !a.isImplicit(o);)
+            for (; o && 'infixop' === o.type && !a.isImplicit(o); )
               ((n = o), (o = n.childNodes[t.childNodes.length - 1]));
             const i = c.getInstance().infixNode_([n.childNodes.pop(), r], e);
             return (n.appendChild(i), t);
@@ -54590,7 +54593,7 @@
             if (a.isImplicit(t)) return c.getInstance().infixNode_([t, r], e);
             let n = t,
               o = t.childNodes[t.childNodes.length - 1];
-            for (; o && 'infixop' === o.type && !a.isImplicit(o);)
+            for (; o && 'infixop' === o.type && !a.isImplicit(o); )
               ((n = o), (o = n.childNodes[t.childNodes.length - 1]));
             const i = c.getInstance().infixNode_([n.childNodes.pop(), r], e);
             return (n.appendChild(i), t);
@@ -54619,7 +54622,7 @@
             const o = (t) => a.isRole(t, 'open');
             if (0 === t.length) {
               const t = n.shift();
-              for (; r.length > 0;) {
+              for (; r.length > 0; ) {
                 if (o(r[0])) {
                   const e = r.shift();
                   (c.fenceToPunct_(e), t.push(e));
@@ -54778,7 +54781,7 @@
             let o = r.comp.shift();
             o.length > 0 && n.push(c.getInstance().row(o));
             let i = 0;
-            for (; r.comp.length > 0;)
+            for (; r.comp.length > 0; )
               (n.push(r.rel[i++]),
                 (o = r.comp.shift()),
                 o.length > 0 && n.push(c.getInstance().row(o)));
@@ -55268,7 +55271,7 @@
           }
           static fromRoot(t, e) {
             let r = t;
-            for (; r.parent;) r = r.parent;
+            for (; r.parent; ) r = r.parent;
             const n = c.fromNode(r);
             return (e && (n.mathml = e), n);
           }
@@ -55661,7 +55664,7 @@
           const r = e[0];
           if (!t.parent) return r;
           const n = [];
-          for (; t;) (n.push(t.id), (t = t.parent));
+          for (; t; ) (n.push(t.id), (t = t.parent));
           const o = function (t, e) {
             for (
               ;
@@ -57048,7 +57051,7 @@
             const n = t.textContent,
               o = 'open' === t.getAttribute('role') ? 0 : 1;
             let i = t.parentNode;
-            for (; i;)
+            for (; i; )
               ('fenced' === i.tagName && i.childNodes[0].childNodes[o].textContent === n && r++,
                 (i = i.parentNode));
             return (
@@ -57497,7 +57500,7 @@
           return (r && o.push(r), o.join(s.LOCALE.MESSAGES.regexp.JOINER_FRAC));
         }
         function m(t, e, r) {
-          for (; t.parentNode;) {
+          for (; t.parentNode; ) {
             const n = t.parentNode,
               o = n.parentNode;
             if (!o) break;
@@ -58141,7 +58144,7 @@
         };
         const s = ['superscript', 'subscript', 'overscore', 'underscore'];
         function a(t) {
-          for (; t;) {
+          for (; t; ) {
             if ('unit' === t.getAttribute('role')) return !0;
             const e = t.tagName,
               r = o.evalXPath('children/*', t);
@@ -58150,7 +58153,7 @@
           return !1;
         }
         function l(t) {
-          for (; t;) {
+          for (; t; ) {
             if ('unit' === t.getAttribute('role')) return !0;
             t = o.evalXPath('children/*', t)[0];
           }
@@ -58159,7 +58162,7 @@
         ((e.rightMostUnit = a),
           (e.leftMostUnit = l),
           (e.oneLeft = function (t) {
-            for (; t;) {
+            for (; t; ) {
               if ('number' === t.tagName && '1' === t.textContent) return [t];
               if (
                 'infixop' !== t.tagName ||
@@ -58358,8 +58361,8 @@
             if (!t) return;
             let e = this.getRebuilt().nodeDict[t];
             const r = [];
-            for (; e;) (r.push(e.id), (e = e.parent));
-            for (r.pop(); r.length > 0;) {
+            for (; e; ) (r.push(e.id), (e = e.parent));
+            for (r.pop(); r.length > 0; ) {
               this.down();
               const t = r.pop(),
                 e = this.findFocusOnLevel(t);
@@ -58527,7 +58530,7 @@
           refocus() {
             let t,
               e = this.getFocus();
-            for (; !e.getNodes().length;) {
+            for (; !e.getNodes().length; ) {
               t = this.levels.peek();
               const r = this.up();
               if (!r) break;
@@ -59245,7 +59248,7 @@
           }
           isInTable_() {
             let t = this.getFocus().getSemanticPrimary();
-            for (; t;) {
+            for (; t; ) {
               if (-1 !== a.ELIGIBLE_TABLE_TYPES.indexOf(t.type))
                 return ((this.currentTable_ = t), !0);
               t = t.parent;
