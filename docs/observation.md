@@ -27,7 +27,7 @@ In the compact notation used throughout the companion documents,
 
 the braces denote one period of the wheel: the number \(1\), then \(N\) itself, then every further totative of \(P*{<
 N}\) up to the largest one \(M < P*{<N}\). The multiplier \(1\) generates the residue class of \(N\) itself and is
-dropped when the object is used as a stream of _composites_; the stream proper begins at \(a = N\), i.e. at \(N^2\).
+dropped when the object is used as a stream of *composites*; the stream proper begins at \(a = N\), i.e. at \(N^2\).
 
 ---
 
@@ -38,7 +38,7 @@ Let \(N\) be prime.
 > **Ownership.** \(\Theta_N\) is exactly the set of composites whose smallest prime factor is \(N\), and
 > \(a \mapsto N a\) is a bijection \(A_N \to \Theta_N\).
 
-_Proof._ If \(m\) is composite with \(\operatorname{spf} (m) = N\) and \(a = m/N\), then \(a > 1\) and every prime
+*Proof.* If \(m\) is composite with \(\operatorname{spf} (m) = N\) and \(a = m/N\), then \(a > 1\) and every prime
 factor of \(a\) is \(\ge N\), so \(\gcd (a, P*{<N}) = 1\) and \(a \ge N\). Conversely if \(a \ge N\) and \(\gcd (a,P*{<
 N}) = 1\) then \(Na\) is composite and every prime factor of \(Na\) is \(\ge N\). ∎
 
@@ -72,7 +72,7 @@ a union of \(\varphi (P*{<N})\) arithmetic progressions of common difference \(N
 
 > **Phase separation.** If \(a \in A_N\) and \(a < N^2\), then \(a\) is prime.
 
-_Proof._ \(a > 1\) and all prime factors of \(a\) are \(\ge N\); a composite such \(a\) would have at least two of them,
+*Proof.* \(a > 1\) and all prime factors of \(a\) are \(\ge N\); a composite such \(a\) would have at least two of them,
 hence \(a \ge N^2\). ∎
 
 So the multipliers split into two phases:
@@ -85,7 +85,7 @@ So the multipliers split into two phases:
 > \(P*{<N} \le N^2\), i.e. iff \(N \le 7\) (\(P*{<7} = 30 < 49\), but \(P*{<11} = 210 > 121\)).
 
 This is why the compact prime-list description of one period is exact for \(N \in \{2,3,5,7\}\) and becomes a
-description of the _prime phase only_ from \(N = 11\) on. The first composite multiplier anywhere is \(121 = 11^2\),
+description of the *prime phase only* from \(N = 11\) on. The first composite multiplier anywhere is \(121 = 11^2\),
 which yields \(11 \cdot 121 = 1331 = 11^3 \in \Theta\_{11}\).
 
 Since a composite multiplier of \(N\) forces \(Na \ge N^3\), the rough phase is reachable below a bound \(X\) only for
@@ -156,7 +156,7 @@ Since a composite multiplier of \(N\) forces \(Na \ge N^3\), the rough phase is 
   \cdot 143 = 1573\), …
 - Prime phase \([11,121)\): all primes. First composite multiplier: \(121\).
 
-This is the first prime whose multiplier period is _not_ a prime list, and it is exactly the point at which the wheel
+This is the first prime whose multiplier period is *not* a prime list, and it is exactly the point at which the wheel
 and the prime list part company.
 
 ---
@@ -171,7 +171,7 @@ position \(n\) is
 
 \[ a \;=\; n/N \;\le\; n/2 , \]
 
-while the _next_ multiplier \(a' = \operatorname{NextRough} (N, a)\) satisfies \(a' < n\) (the primes are \(N\)-rough,
+while the *next* multiplier \(a' = \operatorname{NextRough} (N, a)\) satisfies \(a' < n\) (the primes are \(N\)-rough,
 and Bertrand gives a prime in \( (a, 2a]\)). Hence:
 
 - no step ever consults an integer \(\ge n\);
@@ -216,4 +216,4 @@ Tabulating the exact wheel per prime is not an option: it has \(\varphi (P\_{<p}
 | `fractal.md` §2                    | the stage-\(k\) lattice \(S_k\) whose dilate \(N\cdot S_k\) is deleted at stage \(k+1\) |
 | `theory.md` T15/T18                | the newly-killed residue classes of \(N\); the totatives of \(P\_{<N}\)                 |
 
-One object, four vocabularies. The deletion set of the lattice recursion _is_ \(\Theta_N = N \cdot A_N\).
+One object, four vocabularies. The deletion set of the lattice recursion *is* \(\Theta_N = N \cdot A_N\).

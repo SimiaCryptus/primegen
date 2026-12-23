@@ -592,7 +592,7 @@ needs `p_{k+1} > √N`, i.e. modulus `P_k = e^{(1+o(1))√N} ≫ N`: superpolyno
 the answer. Consequently _every_ wheel sieve is a wheel **plus** a composite-removal mechanism, and all of the
 correctness lives in the second component; the wheel contributes density, not truth. Pritchard's construction is
 non-circular precisely because it respects the window: the prime needed to extend `S_k` to `S_{k+1}` is
-`p_{k+1} = ` the least hole `> 1`, which lies inside the window `S_k` has already certified. That is Claim C1 read on
+`p_{k+1} =` the least hole `> 1`, which lies inside the window `S_k` has already certified. That is Claim C1 read on
 the lattice — the same self-hosting argument this generator runs on. A wheel-based generator that consults a primality
 test _outside_ its window has smuggled in the thing it was supposed to compute; a wheel-based generator that trusts
 holes outside its window is simply wrong.

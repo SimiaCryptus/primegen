@@ -543,10 +543,10 @@ A layer is opened by the pop of its own spine element, so no global \(N\) decide
 ### 4C.4 Duplicate accounting and cost
 
 > **Lemma 4C.5.** \(\mathrm{claimants}_C (m) = \{ (p, v_p (m)) : p\mid m,\ (m=p^{v_p (m)}\ \text{or}\ m/p^{v_p (m)}\ge
-> p)\}\), one layer per claiming prime, and \(\mathrm{claimants}\_C (m) \subseteq \mathrm{claimants}*B (m) = \{p\mid m :
+> p)\}\), one layer per claiming prime, and \(\mathrm{claimants}\_C (m) \subseteq \mathrm{claimants}_B (m) = \{p\mid m :
 > p^2\le m\}\). Smallest strict witness at \(W=30\): \(847 = 7\cdot11^2\) is claimed twice by B (\(7\cdot121\),
 > \(11\cdot77\)) and once by C (layer \((7,1)\), \(r=121\)).
-> Per prime, \(\sum*{e\ge1}\#\{r\in\tilde B_p : p^{e}r\le N\} \approx \kappa_W N (1-1/p)\sum_{e\ge1}p^{-e} = \kappa*W N/p\)
+> Per prime, \(\sum_{e\ge1}\#\{r\in\tilde B_p : p^{e}r\le N\} \approx \kappa_W N (1-1/p)\sum_{e\ge1}p^{-e} = \kappa*W N/p\)
 > — exactly Algorithm B's figure, since the layers only partition the multiples B handles in one stream. The difference is
 > the discarded tail \(r<p\), paid once per layer instead of once per prime:
 > \[ \mathrm{ops}\_C (N) = \kappa_W N\big (\ln\ln\sqrt N - \ln\ln p_w + o (1)\big) \;-\; \Theta\!\big (N^{2/3}/\log N\big). \]
